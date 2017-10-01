@@ -1,3 +1,5 @@
+Each staff member is its own property in an object.
+
 Example:
 ```js
 "Steve Ames":{
