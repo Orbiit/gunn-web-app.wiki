@@ -20,7 +20,7 @@ Copy and paste this code into your JavaScript:
 var clubs,
 xmlHttp=new XMLHttpRequest();
 function callback() {
-  // do things with clubs
+  // PUT WHATEVER YOU WANT TO DO WITH clubs HERE
 }
 xmlHttp.onreadystatechange=function(){
   if (xmlHttp.readyState===4&&xmlHttp.status===200) callback(clubs=JSON.parse(xmlHttp.responseText));
