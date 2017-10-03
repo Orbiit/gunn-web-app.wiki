@@ -13,3 +13,18 @@ Example:
 }
 ```
 Links in descriptions are surrounded with `<a>`...`</a>`. Club information ripped off of the [club list](https://docs.google.com/spreadsheets/d/1HUaNWegOIk972lGweoSuNcXtfX7XuGBTQU-gcTsvD9s/).
+
+## How to use: For beginners
+Copy and paste this code into your JavaScript:
+```js
+var clubs,
+xmlHttp=new XMLHttpRequest();
+function callback() {
+  // do things with clubs
+}
+xmlHttp.onreadystatechange=function(){
+  if (xmlHttp.readyState===4&&xmlHttp.status===200) callback(clubs=JSON.parse(xmlHttp.responseText));
+};
+xmlHttp.open("GET","https://orbiit.github.io/gunn-web-app/staff.json",true); // true for asynchronous
+xmlHttp.send(null);
+```
