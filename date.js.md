@@ -36,3 +36,9 @@ Runs `day` through the JavaScript `Date` constructor in case one of its values i
 DatePicker.css(elem) `position:absolute` `height:1px`;
 ```
 Applies CSS to `elem` using template string magic.
+
+## How to use: For beginners
+Copy and paste this code into the `<head>` tag of your HTML:
+```html
+<script src="https://orbiit.github.io/gunn-web-app/js/date.min.js" charset="utf-8"></script>
+```
