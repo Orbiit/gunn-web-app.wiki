@@ -12,3 +12,9 @@ These methods and properties are only available with the non-minified version; t
 code39.values
 ```
 An object with the barcode lines represented as a number. When converted to base 3, `0` represents a large space, `1` represents a thin bar, and `2` represents a large bar.
+
+## How to use: For beginners
+Copy and paste this code into the `<head>` tag of your HTML:
+```html
+<script src="https://orbiit.github.io/gunn-web-app/js/code39.min.js" charset="utf-8"></script>
+```
