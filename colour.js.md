@@ -51,3 +51,9 @@ ColourPicker.RGBtoHSV(red,green,blue) // converts RGB to HSV
 ColourPicker.HSVtoRGB(hue,saturation,value) // converts HSV to RGB
 ```
 `hue` is 0-359, `saturation` and `value` are 0-100, and `red`, `green`, and `blue` are 0-255. The return values are in an array.
+
+## How to use: For beginners
+Copy and paste this code into the `<head>` tag of your HTML:
+```html
+<script src="https://orbiit.github.io/gunn-web-app/js/colour.min.js" charset="utf-8"></script>
+```
