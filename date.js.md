@@ -1,4 +1,4 @@
-Can be found at [`date.js`](https://github.com/Orbiit/gunn-web-app/blob/master/date.js) or [`date.min.js`](https://github.com/Orbiit/gunn-web-app/blob/master/js/date.min.js). [Demo](https://orbiit.github.io/gunn-web-app/datetest.html)
+Can be found at [`date.js`](https://github.com/Orbiit/gunn-web-app/blob/master/js/date.js) or [`date.min.js`](https://github.com/Orbiit/gunn-web-app/blob/master/js/date.min.js). [Demo](https://orbiit.github.io/gunn-web-app/datetest.html)
 
 The date picker's date format is `{d:DATE,m:MONTH,y:YEAR}`. Months are zero-indexed and years are in the common era. Dates and months can be outside their range and JavaScript will figure it out like magic (eg date -1 is interpreted to be 2 days before the first day of the month given)
 
