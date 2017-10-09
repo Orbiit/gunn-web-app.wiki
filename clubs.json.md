@@ -25,6 +25,6 @@ function callback() {
 xmlHttp.onreadystatechange=function(){
   if (xmlHttp.readyState===4&&xmlHttp.status===200) callback(clubs=JSON.parse(xmlHttp.responseText));
 };
-xmlHttp.open("GET","https://orbiit.github.io/gunn-web-app/json/club.json",true);
+xmlHttp.open("GET","https://orbiit.github.io/gunn-web-app/json/clubs.json",true);
 xmlHttp.send(null);
 ```
