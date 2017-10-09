@@ -1,6 +1,6 @@
 **Note that "colour" is spelled with a "u."**
 
-Can be found at [`colour.js`](https://github.com/Orbiit/gunn-web-app/blob/master/colour.js) or [`colour.min.js`](https://github.com/Orbiit/gunn-web-app/blob/master/js/colour.min.js). [Demo](https://orbiit.github.io/gunn-web-app/colourtest.html)
+Can be found at [`colour.js`](https://github.com/Orbiit/gunn-web-app/blob/master/js/colour.js) or [`colour.min.js`](https://github.com/Orbiit/gunn-web-app/blob/master/js/colour.min.js). [Demo](https://orbiit.github.io/gunn-web-app/colourtest.html)
 
 ## Usage
 ```javascript
