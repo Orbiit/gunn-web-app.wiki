@@ -755,6 +755,78 @@ SEAN: Henry, I can’t get on the admin’s bad side again. They’d look for an
 HENRY: Look, I’m sorry, I-\
 SEAN: See you, Henry. Actually, I probably won’t.\
 
-Sean leaves. Henry is :pensive:. He opens his computer and looks at the unfinished code.
+Sean leaves. Henry is `:pensive:`. He opens his computer and looks at the unfinished code.
 
 CUT TO BLACK
+
+### The beginning of gunn.app
+* https://youtu.be/eWgjKYmMlsQ
+* May 28, 2021
+* WIP Title: The Beginning of gunn.app
+
+School - Afternoon\
+Brandon is walking through the school, past posters advertising his app. He passes [extra 1].
+
+EXTRA 1: Hey, how do I cancel my subscription to your app? I can’t find the option anywhere.\
+BRANDON (chuckles): Why would you want to do that? You mean to say you’ve memorized the schedule?\
+EXTRA 1: Nah, I’m just gonna use the other app.\
+BRANDON: … “Other app”?\
+EXTRA 1: Yeah, so how do I? You know what, I’ll figure it out later. I gotta go.
+
+Brandon stands, stunned. Edmund passes.
+
+BRANDON: Hey, you. What’s going on? What’s this “other app” people are talking about?\
+EDMUND: What… ? Oh, you didn’t hear? There’s another app that tells us the schedule and everything gunn.app should do. And it’s free.\
+BRANDON: What do you mean?? Where??\
+EDMUND: Here. See?
+
+Edmund shows the app.
+
+EDMUND: Maybe now you’ll actually fix your broken software to compete. Unlikely though. At least you made bank while you could, huh?
+
+Edmund walks away, leaving Brandon further speechless.
+
+CUT TO\
+Brandon runs to catch up to Henry.
+
+BRANDON: Henry-\
+HENRY (fake nice): Oh hey, Brandon. I thought I was Stevey?\
+BRANDON: How’d you get Sean to finish it? I’m gonna get the admin to-\
+HENRY: He didn’t. This was all me. And it isn’t actually a copy. I wrote it all myself. What, am I not allowed to do the same thing as you?\
+BRANDON: You aren’t doing the same thing. Using all the publicity I’ve made as a springboard for your copy? That’s low. I knew from the start you’re just like all the leechers in the world-\
+HENRY: And you? Stealing someone else’s work for your profit? How are you any better?\
+BRANDON: You don’t know shit about me. Or my app, or this school-\
+HENRY: Face it. This is gunn.app. Accessible to everyone. No matter how much you steal and take, you’ll never make the real gunn.app.\
+BRANDON: It… it doesn’t matter. I can still take it up to the admin. I can still-\
+HENRY (laughing): You can try. 
+
+Henry leaves, as many people have now done to Brandon.
+
+BRANDON: Henry. Henry-
+
+CUT TO\
+Sean pulls up the new app on his computer. In the about section, there is subtle text that reads “with help from Sean Yen.”
+
+CUT TO\
+Outside Timothy’s House - Late Afternoon\
+Henry has gunn.app open (the real one). He starts to change the things and stuff and glitches and all that you know what goes here. Big glitch moment.\
+
+CUT TO EPISODE 0 FOOTAGE
+
+CUT TO 3RD PERSON\
+Timothy, holding a camera, and Brandon (actual Brandon) stand outside the gate.
+
+HENRY: Guys?\
+TIMOTHY: Where did you go?\
+HENRY: I- I was just… clearing my mind I guess. Who made gunn.app again?\
+BRANDON: Uh, Sean? Henry, are you good? Look, I’m sorry about earlier, if you don’t feel well-\
+HENRY: No, no. I feel fine-\
+BRANDON: Yeah. I guess they were lying to me. Nothing happened when I switched the letters and numbers. I could have sworn that-\
+HENRY: Well. What did you think would happen?\
+BRANDON: I don’t know… \
+HENRY: You really are something aren’t you?
+
+A pause.
+
+TIMOTHY: Uh. So. Are we going to film this video or what?
+
