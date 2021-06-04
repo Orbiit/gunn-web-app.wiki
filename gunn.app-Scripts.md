@@ -511,3 +511,134 @@ Timothy: Bro, get him back, I don’t have time tomorrow! [Brandon runs outside 
 Brandon: Hey man, I’m sorry, I didn’t mean- [goes through the backyard door, no one there] Henry??
 
 Timothy: Where’d he go? [Brandon brings the phone back and holds it up so Timothy can see it. Beneath the mess of static and glitches, the UI of `[Redacted]` can be seen]
+
+### Where did he go?
+* https://youtu.be/PIvBotSVnqo
+* May 7, 2021
+* WIP Title: Where did he go
+
+Timothy’s House - Afternoon\
+Camera follows behind Henry as he leaves the premises. Glitches intensify as sounds of Episode 0 play.
+
+BRANDON: Henry?\
+TIMOTHY (lowering in pitch): Where’d he go?
+
+CUT TO BLACK\
+Silence. Henry is in the AU but does not realize. Henry gets his bearings for a moment and pauses at the front porch to calm down.
+
+HENRY (noticing the silence and turning back): Hello? Guys?
+
+Henry turns to go back to the backyard but finds no one there.
+
+HENRY: Guys? Where did…
+
+WIDE SHOT OF EMPTINESS
+
+Street - Afternoon\
+Henry is walking down the street, ostensibly to go home.\
+CLOSE UP ON HENRY\
+Henry pulls out his phone and pulls up gunn.app, but is surprised to find an account login page.
+
+HENRY (under breath): What… ? Why would Sean… ?
+
+Henry goes to create an account but is frustrated to find a credit card information box. He puts his phone away.
+
+WIDE SHOT SHOWING BRANDON COMING INTO SCENE\
+Henry sees Brandon on his phone and briskly translates his position closer.
+
+HENRY (calling, catching up): Hey, Brandon! What are you doing over here? Why’d you leave?\
+BRANDON (looking up, extremely confused): Uh… who are you? Wait, I’ve seen you around... Stev...ey? Stevey.\
+HENRY (exasperated): Nice prank. How did you get here ahead of me? What’s going on? And what did Sean do with gunn.app?
+
+Brandon, who was about to leave, stops and puts his phone away.
+
+BRANDON (mild internal panic): Wait, what? Sean? Sean who?\
+HENRY (sarcastic): Sean Yen? You know, the guy whose app we were just making a video for?\
+BRANDON (larger internal panic): I think you’re confused. Sean Yen isn’t the creator of anything as far as I’m aware, much less an app.\
+HENRY: Then who created gunn.app?\
+BRANDON: What, gunn.app? _I_ did.
+
+END
+
+### Stay away from Sean
+* https://youtu.be/_grY1gJaeqY
+* May 14, 2021
+* WIP Title: Letters and Numbers
+
+Street - Afternoon
+
+BRANDON: Why did you think Sean Yen created _my_ app? Who told you that?\
+HENRY (beyond confusion): I- No one told me- It’s-\
+BRANDON (pausing to think): I don’t know who is spreading that stuff, but stay away from Sean Yen, alright? Trust me.\
+HENRY (dumbfounded): You guys were literally just-\
+BRANDON (considering, interrupting): Actually, why don’t I just give you a free trial of gunn.app for a whole week. On the house.
+
+Brandon takes the phone out Henry’s hand unprompted, fiddles with it, and hands it back with a condescending aire.
+
+BRANDON: Voila. And all you need to know is that I made it and I have nothing to do with Sean. Look, I have more important things to do right now. Glad I’m helping you get to class on time, Stevey.
+
+Henry pulls out his phone once more and opens the texting app. He types “Sean Yen” but nothing shows up. Same for “Steven Xue” and “Timothy Herchen.” Instead there are completely random names. He then opens gunn.app and sees the familiar features with one exception: the numbers have been replaced with letters.
+
+EXTREME CLOSE UP ON LETTERS
+
+HENRY: I swear, of all the times for him to be right-
+
+He tries to open settings, but finds a modal asking him to upgrade to the premium plan.
+
+HENRY: Bruh.
+
+CUT TO BLACK\
+The sound of a bell plays.
+
+Outside School - Afternoon\
+Brandon is walking from school as Henry catches up.
+
+BRANDON: Oh, hi Stevey. How’s the app been treating you?\
+HENRY: Look, can we talk about something real quick? I know this sounds crazy, but I don’t know any other explanation for what’s going on.\
+BRANDON (apathetic): Well, that’s ominous.\
+HENRY: I don’t know how this happened but- The people are supposed to know me don’t. And the people that do are complete strangers to me. Look, we’re supposed to be friends. But you don’t know who I am.\
+BRANDON (chuckling, humoring): Sure I do, Stevey, look, remember when-\
+HENRY: My name’s not even Stevey. It’s Henry. And you are Brandon Chung, born February 24, student ID 95023888-
+
+Brandon finally stops walking.
+
+BRANDON: Okay, that’s going a bit too far. Have you been stalking me?\
+HENRY: Look, you even told me about that one time someone `[Redacted]`.\
+BRANDON (big pause): So. Henry. Where are you even from?\
+HENRY: Yesterday, you, Timothy, and I were filming a video for gunn.app. Then, you started spouting off this stupid conspiracy theory that changing the numbered periods to letters on gunn.app would do something- I don’t even know. And we tried to humor you, and everything started falling apart, and you guys just disappeared. And everything changed.\
+BRANDON: Are you saying your memories changed? Because I know what I’ve been doing for the past 17 years, and it’s definitely not that.\
+HENRY: I don’t think this universe changed. I think I’m from a different one.
+
+Brandon scoffs and starts walking again.
+
+BRANDON: You know that’s pretty hard to believe.\
+HENRY: How else do you explain my knowledge about `[Redacted]` in elementary school?\
+BRANDON: Fine, let’s assume that what you’re telling me is true. It’s entertaining anyhow. Why don’t you just change the letters back to numbers on my app to go back?\
+HENRY: That’s another reason I’m talking to you. I can’t access the settings without paying.\
+BRANDON (laughing): If all this is just to get a free copy of gunn.app then I have to applaud you for your research. Here.
+
+Brandon once again takes Henry’s phone without asking, and uses a login to access settings.
+
+HENRY: Okay, so I’ll just do what I did in reverse.
+
+Henry begins to change the letters. Glitches akin to Episode 0 play out. Brandon is noticeably disturbed. After the last letter is changed, a glitch starts to happen but fizzles out.
+
+BRANDON (after a pause): Well, you’re still here.\
+HENRY: Wait, but the glitching. You saw that, didn’t you?
+
+Brandon hesitates to answer.
+
+HENRY: I know you did. Don’t you see? How do you explain that?\
+BRANDON (more hesitant): Look, I- I don’t know what to say. If it did the… stuff you know, why didn’t it work this time?\
+HENRY: You’re the one who coded it, you tell me!\
+BRANDON: I coded it, yes, but I didn’t think my app was some stupid interdimensional gateway! Sorry, I’m just- this is a lot to take in, you’ll understand.
+
+Brandon stops to think.
+
+HENRY: I mean, we could ask Sean-\
+BRANDON (hastily): **No.** Not Sean. I don’t know what Sean is like where you are from but here, don’t even try to talk to him. He’s- not quite right. You know? How about this. I’ll help you. We can look through the code, see if there’s any way we can fix this. Why don’t we meet this evening, give me some time to think about all this.\
+HENRY: Alright, I guess-
+
+Brandon has already turned to leave, leaving Henry alone with gunn.app that still slightly glitches.
+
+END
