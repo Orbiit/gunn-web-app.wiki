@@ -101,3 +101,18 @@ Hi, Henry from gunn.app here. Here's a little known trick you can use with gunn.
 
 And that’s not all. If you missed the club fair, you can still see every club’s video on the club tab and even add your clubs to the schedule.
 gunn.app. It’s as simple as 55643.
+
+### The End of gunn.app | gunn.app
+* https://youtu.be/C3Shm6MQEOY
+* June 3, 2021
+* WIP Title: Farewell
+
+[]()
+
+* Hi, Henry from gunn.app here.
+* Here’s a fact: this school year is coming to a close. Now, here at gunn.app, we all are seniors, so hopefully, we won’t be returning to Gunn High School in the fall. And while we would love to maintain a scheduling app for a school we do not attend, we really in fact would not. So after next year, gunn.app will no longer be maintained or updated in the future.
+* Now, that does not mean that the URL gunn.app will cease to exist. We’ll be putting up other student-made apps that will be kept up-to-date on our page to help everyone make the switch
+* The URL Gunn.app was created to make it easier for people to get to the app. After all, who wants to type orbiit (with two Is) dot github dot io forward slash gunn dash web dash app? And to promote Gunn.app, we filmed a short video over a couple of lunch periods advertising it with a PSA about vaping. We didn’t think many would watch it other than some friends. But it turns out, Gunn student are really into vaping.
+* Of course, while there is Henry from gunn.app, none of our videos would exist without the other people from gunn.app. The entire process from writing to directing to shooting to audio to editing takes a lot of work from a lot of people.
+* We’ve certainly evolved our set over the last year from having a person just off screen pointing a phone at our mouths to actual audio, and going from a chromebook teleprompter to actually memorizing our lines.
+* Not everything changed, however, and not everything will. Gunn’s schedule will always be impossible to understand. SELF will always be here to teach us how our handshakes will lead to our lifelong success. And fifty percent of Gunn students will always be in those piss-filled shit-stained rank-ass bathrooms. Just remember: say no to vaping, and say yes to gunn.app.
