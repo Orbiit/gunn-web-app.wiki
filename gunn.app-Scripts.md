@@ -116,7 +116,201 @@ gunn.app. It’s as simple as 55643.
 * We’ve certainly evolved our set over the last year from having a person just off screen pointing a phone at our mouths to actual audio, and going from a chromebook teleprompter to actually memorizing our lines.
 * Not everything changed, however, and not everything will. Gunn’s schedule will always be impossible to understand. SELF will always be here to teach us how our handshakes will lead to our lifelong success. And fifty percent of Gunn students will always be in those piss-filled shit-stained rank-ass bathrooms. Just remember: say no to vaping, and say yes to gunn.app.
 
-## gunn.app Series
+## gunn.app Series Planning
+Prior to creating "Where did he go?", there were many iterations of what would become that story as the series was planned out and expanded. These are the prototype drafts written in that time period.
+
+### Version 0
+[Begin with black screen and dialogue from last video]
+
+Henry: I’m leaving bro.
+
+[Scene 1a; Timothy’s House; First Person Henry: Start with a shot of the hallway. He goes to exit the backyard. Glitches intensify as he reaches the front porch, as a riser plays. At its climax, cut to black and silence]
+
+Brandon [distorted]: Henry?
+
+Timothy [distorted]: Where’d he go?
+
+[Scene 1b; Henry / Environment: Hit. Cut to the alternate world, with heavy color correction. Have a couple shots before cutting to Henry. He is startled but continues to walk away]
+
+[Scene 2a; School; Henry: Cut to Henry walking by a school fence, likely a middle school. Posters hang like “BE ON TIME” and “TARDIES. JUST SAY NO.” He pauses, startled at their appearance. Scene 2b; Wide: Eventually, he comes across Timothy and Brandon, chatting idly. Scene 2c, 2d, 2e for each character]
+
+Henry: Wait, what are you guys doing here? How did you get here?
+
+Brandon [confused]: Uh, do we know you?
+
+Henry: Wow, real funny guys. Seriously, were you following me?
+
+Timothy: Sorry, who are you? Respectfully, I seriously don’t know who you are. But if you’re looking for conversation credit, you’re welcome to-
+
+Henry: Yeah, cool prank. [Pulls out phone and opens Facebook] If you really don’t know who I am, how do you literally explain Ovinus’s Facebook? [Shows fake FB 404 page “This person does not exist”, receives blank stares. Henry looks at the phone and realizes] Wait, what? Where- Okay, this is too weird. I don’t know what’s going on-
+
+Timothy: Are you okay? Do you need to go to the wellness-
+
+Henry: But- What about gunn.app? Our videos? [Tries to pull it up, gets same results]
+
+Brandon: gunn.app? Never heard of it, but that’s actually a really good URL now that you say it. You know, I could really see someone making a really cool and useful app with that URL because it’s so nice-
+
+Henry [not listening]: Goddammit, you actually might have been right this time.
+
+Brandon: I know! It’s just so catchy!
+
+Henry: Not you! I mean yes you but not- Look, you’re telling me that you’ve never heard of gunn.app? [blank stares] How do you keep up with the schedule?
+
+Timothy: The Gunn schedule? Oh, we use TheGunnApp of course.
+
+Brandon: But since the school changed the schedule, that app is outdated. Do you go to Paly or something? I don’t know if you’ve followed what happened at Gunn, but after the schedule changed, no one was able to figure it out. No one got to class on time.
+
+Timothy: The admin tried their best, even going as far as creating their own app, but it wasn’t supported on Android, so it didn’t take off.
+
+[Brandon and Timothy’s phones ring]
+
+Brandon: One sec, gotta fill out my daily SELF check-in. I’d say I’m a 5 today, how about you, tim? 
+
+Timothy: Probably a 4; feeling a little tired today but still doing great!
+
+Henry: A checklist?
+
+Brandon: Yeah, one of those methods to get us to be on time that the admin tried was to make us put down what we did every hour. In fact, I didn’t really know Timothy at all at first, but we were both looking for someone to socialize with, and well, here we are.
+
+Henry: Wait, wait, you’re telling me that you guys have to do these check-ins every day?
+
+Brandon: I mean, these are administration approved; it really relieves mental stress to know that I always have someone to talk to every day.
+
+Timothy: Do you not have these at your school? They really help; it just takes a few weeks to get used to it.
+
+[Sean walks up. Scene 2f]
+
+Timothy: And Sean arrives! Why didn’t you come before the check-in? We could’ve submitted them together!
+
+Sean: Sorry, I was getting some virtual tea and seaweed from the wellness center. Want some? Who’s this?
+
+Brandon: Not sure; he seems to be from another school; maybe he’s just visiting Timothy.
+
+Timothy: I don’t know him either!
+
+Brandon: I mean you could’ve just forgotten him; you know too many people after all. He seems to know you at least.
+
+Henry: Sean, this is going to seem like a weird question. But have you ever made an app that helps students keep track of the school schedule? Like `[Redacted]` but modern, on the web, and with a bunch of other great utilities?
+
+Sean: Why would I need to do that? `[Redacted]` already covers all of that! 
+
+Henry: Sean, trust me. [Intense tone] You probably don’t know me here, but you have got to make that app.
+
+Sean: I mean, now that you’ve made me remember, I just might.
+
+Henry: How long will it take you? A month? A week-
+
+[Cut / pan back to Sean, who has somehow got on his chromebook with inhuman speed. He finishes typing]
+
+Sean: Okay, it’s done.
+
+Henry: And the domain?
+
+[Cut / pan to Timothy, who likewise has somehow got on his phone and registered a domain]
+
+Timothy: I just bought it. Should be good to go.
+
+Henry [slightly taken aback by this swiftness]: Oh, wow, okay, let’s see it. [Pulls up UGWA on phone]
+
+Brandon: \*sounds of awe\*
+
+[A distant E can be heard]
+
+Brandon: Damn, missed class again. I could have sworn we had more time!
+
+Timothy: Well, sir, looks like class is calling. I hope you find what you’re looking for! [They all leave]
+
+Henry: You know what, I think I know what I have to do. [Starts changing the letters back to numbers; the glitching happens again. Scene 2g; Henry: Upon completion, Henry warps to the REAL world, alone]
+
+[Scene 3a; Timothy’s House; Henry: Cut to Henry approaching Timothy’s backyard again. There is Brandon and Timothy wearing the same clothes as last video]
+
+Brandon: Yo, where the hell have you been, it’s been like an hour. You know, I really didn’t do anything to your-
+
+Henry: You know who I am. You know who I am!
+
+Timothy: Uh… yeah?
+
+[Pause]
+
+Henry: You know what. Maybe the water fountains really do have chlorine in them.
+
+[Cut to black. Roll fake credits]
+
+[Directed by: The Office of Ovine Propaganda and Service]
+
+[Written by: The Office of Ovine Propaganda and Service]
+
+[Produced by: The Office of Ovine Propaganda and Service]
+
+[Edited by: The Office of Ovine Propaganda and Service]
+
+[Music by: The Office of Ovine Propaganda and Service]
+
+[Cast]
+
+[Henry Poole as Henry Poole]
+
+[Brandon Chung as Brandon Chung and Brandon Chung]
+
+[Timothy Herchen as Timothy Herchen and Timothy Herchen]
+
+[Sean Yen as Sean Yen]
+
+[Scene 4a: Cut to black and hold, then cut to alternate peeps walking back to class]
+
+Timothy: You know, respectfully, that guy was hella sus. Seems like the kind of person who actually goes to class.
+
+Sean: Quite scary indeed. [Pause] Well you know, now that we have this nice app, we should probably advertise it. [Murmurs of assent]
+
+[Pause]
+
+Brandon: Want to make a video? [end.]
+
+### Version 0.5
+3–4 episodes (to be figured out later)
+1. **henry introduction, joins gunn**
+   1. take it a lot slower when it comes to Henry coming to terms with being in AU. Have lots more proof to him to convince him that this magical thing is actually real
+   2. gives us the opportunity for henry to see his alternate self
+2. **henry convinces y’all to start building gunn.app, ending with foreshadowing that the admin is watching**
+   1. Maybe just shoot this at gunn near some of the security cams, the film can turn towards it near the end of the ad, foreshadowing the watchful eye of the administration
+   2. continuation in that he somehow finds a way to convince you (maybe has some evidence somehow)
+   3. should be the beginnings of gunn.app’s redevelopment
+      1. gunn.app’s eventual failure makes it so that teasing gunn.app here specifically would be disappointing
+      2. sean and them should not yet be convinced by the end of this. Maybe at minimum have henry say something about his intentions to recreate gunn.app
+   4. Henry needs to realize at some point that it's his duty / obligation to solve the problems of the AU; if he is just doing it to get back home, it seems selfish
+3. **admin THWARTS gunn.app; `[Redacted]` contains all its features and admin stops gunn.app development**
+   1. As they near completion, PAUSD should have a PSA of a new update to `[Redacted]`, which somehow takes over Gunn.app, maybe by stealing all the new features gunn.app was going to introduce
+      1. something needs to happen where Sean physically cannot make gunn.app. should be that their planned release is thwarted using reasons stated earlier.
+      2. maybe like fear or something rather than brainwashing; regardless, he should lose the confidence he had before and become unable to continue.
+      3. disconnectedly, what if the reason why sean is unable to continue is because yangyang is held hostage somehow lol; Also, this could be a use for the catalyst toward tim turning against admin; sean could, rather than being demotivated, just be unable to work on it due to the watchful eye of admin, and unable to talk about yangyang situation. Somehow Tim might find out, the tipping point to them realizing the evilness of admin, and thus the two working together to get back yangyang and stop the admin from stopping `[Redacted]`.
+   2. We need to have the classic second-act moment of failure when all hope seems lost. But also if `[Redacted]` just randomly comes in after it seems too deus ex machina. We need to create a conflict that hits hard but also tease the solution beforehand to get a good payoff
+      1. Maybe somehow show that sean, although working on gunn.app, doesn’t seem as enthusiastic as base reality sean. Henry could become worried, and discretely request help on #n-building in GUNN DISCORD, where `[Redacted]` and `[Redacted]` begin conversing in secret with him. This way, `[Redacted]` is an idea before gunn.app dies.
+      2. for henry’s protagonist arc to make sense, he needs to be crucial to `[Redacted]`'s creation, but idk about this option, really just stemming again from me wanting sean to have a stronger character
+      3. sean is sorta “retiring” in terms of character, and in terms of henry maybe he should just talk to `[Redacted]`/etc before gunn.app dies, and somehow needs to recover the data from gunn.app to begin work on `[Redacted]`
+      4. This is their start of their story and the end of ours, they should have mini arcs but in the end where they go and who they become is after this story
+      5. in the end `[Redacted]` is mostly made by them idk; i still like the idea of sean somehow being taken down by the admin, so that henry can be able to take over it somehow yk
+   3. Henry can serve the leader role while Sean or `[Redacted]`/`[Redacted]` do the actual work in this manner. So henry isn't really taking over, he just has to find something new
+      1. what henry and others can provide is stuff like cover, intel, etc
+      2. Tim & u r sorta side rn and i’m not sure where to fit them in; maybe they’ll be more crucial in the battle against admin. hard to make an admin villain without real admin actors
+      3. Could just say in AU admin forced everyone back to school, virtual classes lower imp; plus this will be in march/april so we should be IRL
+      4. its poetic tho if every one of us gets a part / arc
+      5. yall developing your “real” personalities by the end of the novel; from starting as some brainwashed crony, but i’m not sure how to fit that all in without it being too disconnected
+      6. what if you are the “propagandist” I.E. you find “conspiracy theories” (like you do in base reality) and begin spreading it to counter admin propaganda; idk about tim yet
+      7. we need a villain lol that is onscreen. I could be the one to expose sean and in the end i have the opportunity to do the same to `[Redacted]` but henry convinces me otherwise, also allows for a nice moment true
+      8. that’s better suited to Tim; your character is more chaotic neutral than like evil; I think it’s fine to just have you be the “flat earther” of the group. Tim could have a reason to out sean; maybe he is unable to escape the brainwashing somehow and believes admin is right, but realizes his fault later on in the story and changes idk
+      9. a more compelling arc is if this villain knows exactly what they are doing. Otherwise it's just they didn't know better / blame it on the brainwashing I guess the DND alignments can figure out later. The reason i was saying i could be that guy is just cuz i cant see many of yall in a bad guy mode lmao i think i can sell being a selfish person
+      10. we’d need a reason for why Tim would be willingly on their side. Maybe we should just ask tim lol. The thing is your character in canon doesn’t really have the intellect shall we say to play the plotting villain yk yes but it should still be similar to your real personality, just warped by brainwashing
+4. **OOPS recruits `[Redacted]` and `[Redacted]`, and secretly develops their new project, `[Redacted]`, with newer features `[Redacted]` is unable to compete with**
+   1. I love `[Redacted]` and `[Redacted]` as much as the next guy but idk how much i want them to be main characters in oops given that they aren't part of it. I would rather they be teased, after all, its us passing on the torch from one group to another
+      1. Maybe we only teased that henry/`[Redacted]`/etc are working on a secret project, `[Redacted]` (name is not as obvious as gunn.app, can come up with some cover story for the project). Furthermore, as henry is not directly involved, they are not under as watchful of an eye and are able to develop in peace
+      2. Seems like the story is then just of a failed version of `[Redacted]` and in the end, `[Redacted]` just happens regardless of henry’s involvement
+5. **Mock `[Redacted]` advertisement based off of the original gunn.app advertisement (Hi, `[Redacted]` from `[Redacted]` here or something)**
+6. **Students slowly begin using `[Redacted]`, and henry types in A-G into `[Redacted]`, once again glitching him back into base reality, and accidentally bringing a copy of `[Redacted]`'s code into it as well**
+   1. We need to see the resolution of the horrible admin shit being reversed, also convinces henry that his work is done
+      1. if we directly “reverse” the admin’s work, it’s like saying “fuck self” very openly. We could just have Henry return, and maybe have seen/them somehow assure that they won't be brainwashed again or something like that (sentimental goodbyes?)
+      2. maybe not reverse the admin’s goals, but at least make the situation better so the admin doesn have to implement these comically awful things
+
+## gunn.app Series Final Scripts
 ### The end of gunn.app?
 * https://youtu.be/VDvyxK2oaxY
 * October 31, 2020
