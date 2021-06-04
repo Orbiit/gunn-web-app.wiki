@@ -1,3 +1,1 @@
-Welcome to the Unofficial Gunn Web app (UGWA, `gunn-web-app`) wiki!
-
-Here you might find some resources that you can use in your own apps
+This is the gunn.app wiki. Here there will be some miscellaneous resources that might help one create similar apps or advertising campaigns!
