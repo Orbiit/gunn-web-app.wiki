@@ -374,6 +374,74 @@ SCHOOL:
 8. Tim DEEP MOMENT
 9. Henry win
 
+### Version 1, Henry's Idea
+HENRY’s CRAZY IDEA (DON'T MIND THIS)
+* Classic school dystopia, like Yesn’t + SELF Simulator, or gunn server story#1
+* Weird color correction makes it clear that this is a backwards universe
+* students are strictly controlled by the almighty admin
+* making Gunn.app in this alt. universe is rebellion
+* Timothy is pawn/spy of admin and their cronies
+
+[‘Where did he go’ sfx.] The sounds get louder before it cuts to black
+
+Fade into the scene, a street with brandon at the end in the distance. The colors are dark. Wind howling sound effect. Brandon walks along street, dejected, staring at his phone. He is dressed in dark clothes, and does not look okay.
+
+Henry (from our universe) notices him, and calls out “Hey Brandon, what’s up?”. Brandon barely looks up, gives a sad look, and goes back to his phone as he continues walking along the road in the direction of henry.
+
+“Look, I’m sorry for rushing out. How’d you get over here so fast, by the way?”\
+Brandon is close now, and mumbles “do I know you?” in a depressed manner.
+
+“Dude, I’m sorry! We can film later, okay?” -Henry\
+Brandon says nothing and passes Henry. 
+
+### Version 2
+**Characters**
+* Henry (Protag): Only desire is to return home through relying on Sean; → takes LEADERSHIP
+* Brandon (Antag): Completely just selfish for financial / college reasons
+* Sean: Side character lol, presented as “mentor” character / Henry’s only way out initially
+
+**Plot**
+1. Henry arrives / introduction
+   1. Henry gets tped to AU
+      1. footsteps/shouting behind him cease (things go silent)
+      2. He is confused as to why everything is silent, goes back into the backyard to find all things missing, no indication that anyone has been there for a while (no filming happened)
+      3. for some reason decides to not question it and just go home (scenes for walking, maybe notices weird things)
+   2. Proceedings
+      1. Henry tries to head home, because he thinks nothing has happened and he wants to go home
+      2. At some point, Henry checks the website, realizes the number/letter thing (flashback to remind viewers?)
+      3. Henry meets someone which solidifies proof of AU? (I want Henry to know before he meets Brandon)
+2. Henry meets Brandon
+   1. Henry sees Brandon
+      1. Confirms is in AU, tells him about it
+      2. Brandon wants to help him go back after usage of Brandon’s app fails to work
+      3. Henry thinks in this universe Brandon did the coding; in reality Brandon stole from Sean, Brandon now wants Henry out because Henry has the knowledge so helps for that reason
+   2. Brandon is the fake news media
+      1. Tells Henry false things about Sean
+      2. Frames the monetization as a necessary thing, as story progresses more unethical and bad things about him starts to show
+3. Henry seeks Sean
+   1. Henry finds hints that Sean is the real mastermind in the code (idk, something needs to convince him that Brandon might be lying)
+      1. Henry seeks out Sean, who is hesitant because who tf is Henry
+      2. Eventually they meet up and Sean tells Henry the truth
+   2. Henry convinces Sean
+      1. Henry says that Brandon’s threats are empty because no one is quite aware of how deep his connection with admin runs
+      2. Sean agrees to secretly do it
+4. Brandon expose
+   1. Henry makes / has made some mistake that allows Brandon to discover gunn.app (I feel like Henry needs to make a mistake rather than it was never meant to be)
+      1. Admin pissed, consequences dealt against Sean who refuses further action
+      2. Brandon is like “sorry bro, I want you gone too but I need the dough”
+      3. Henry is SAD CHARACTER DEVELOPMENT TIME
+   2. Henry motivated
+      1. Begins to code on his own, making a much better app
+      2. Makes sure not to repeat said mistake
+5. Henry wins
+   1. Henry finishes app
+      1. Maybe Henry could enlist Sean’s help in promoting the app (just to give some good ending to Sean’s character instead of him just kinda dying out)
+      2. People like it yay, he brings it to admin who also see it's not a copy
+      3. Brandon falls out of favor and is pissed
+   2. Henry returns
+      1. Does the number shit (if he does it on his own app, canonically this means that the reason it didn’t work on Brandon’s is because the app wasn’t truly a “gunn.app” as it was copied / monetized and this needs to be made clear)
+      2. Moment of where tf were you from base reality folk
+
 ## gunn.app Series Final Scripts
 ### The end of gunn.app?
 * https://youtu.be/VDvyxK2oaxY
