@@ -158,7 +158,7 @@ Brandon: I know! It’s just so catchy!
 
 Henry: Not you! I mean yes you but not- Look, you’re telling me that you’ve never heard of gunn.app? [blank stares] How do you keep up with the schedule?
 
-Timothy: The Gunn schedule? Oh, we use TheGunnApp of course.
+Timothy: The Gunn schedule? Oh, we use `[Redacted]` of course.
 
 Brandon: But since the school changed the schedule, that app is outdated. Do you go to Paly or something? I don’t know if you’ve followed what happened at Gunn, but after the schedule changed, no one was able to figure it out. No one got to class on time.
 
