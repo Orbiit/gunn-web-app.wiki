@@ -1,4 +1,3 @@
-# gunn.app Scripts
 gunn.app created many videos during the span of 2020&ndash;2021 to promote the app. These are the original scripts that led to those videos, preserved from the original Google Doc. Note that changes would often be made to the scripts during filming and post-production which are not reflected here.
 
 ## Completed Ads
@@ -116,3 +115,73 @@ gunn.app. It’s as simple as 55643.
 * Of course, while there is Henry from gunn.app, none of our videos would exist without the other people from gunn.app. The entire process from writing to directing to shooting to audio to editing takes a lot of work from a lot of people.
 * We’ve certainly evolved our set over the last year from having a person just off screen pointing a phone at our mouths to actual audio, and going from a chromebook teleprompter to actually memorizing our lines.
 * Not everything changed, however, and not everything will. Gunn’s schedule will always be impossible to understand. SELF will always be here to teach us how our handshakes will lead to our lifelong success. And fifty percent of Gunn students will always be in those piss-filled shit-stained rank-ass bathrooms. Just remember: say no to vaping, and say yes to gunn.app.
+
+## gunn.app Series
+### The end of gunn.app?
+* https://youtu.be/VDvyxK2oaxY
+* October 31, 2020
+* WIP Title: Halloween Spooky
+
+[Starts mid conversation between Brandon and Henry]
+
+Henry: I don’t know about this one… 
+
+Timothy: Uh, can we get back to filming or are you going to just continue ranting about your stupid theories? We need to finish this this week!
+
+Brandon: No, no, this isn’t just a conspiracy theory, it’s totally true. I didn’t even believe it myself at first!
+
+Henry: Yeah, it’s real, just like the time you said that the drinking fountains were filled with nicotine to get us addicted to them, or the time you claimed that the school chromebook cameras were spying on you because you got caught cheating off someone else.
+
+Timothy: Um, guys, can we actually get the filming done?
+
+Henry: No, no, I want him to finish. Who knows, this could be good clickbait content!
+
+Brandon: Trust me, this isn’t like those other times! Though those are still true. Okay, let me start at the beginning. So you know our schedule right? Period 1, 2, 3, 4, something something, 7?
+
+Henry: Yeah, and?
+
+Brandon: Well, apparently---and I have this from a very reputable source---it wasn’t always like that.
+
+Timothy: What do you mean? How else can you count without-- Actually, can we just leave this till after the filming please?
+
+Brandon: Believe me, you gotta hear this first. The craziest thing is that a long time ago, they used LETTERS.
+
+Henry: Okay, now that’s just outrageous.
+
+Timothy: Stop talking nonsense and just get on with the GODDAMN SCENE!!!
+
+Brandon: Look, tell you what. Let me just try one thing. Just one. One! It’ll only take a minute! It’ll be worth it, I promise.
+
+Timothy: Fine, one minute. We’ve got a tight deadline.
+
+Henry: I’m still confused. Why would they change the schedule? That makes no sense!
+
+Brandon: There must be something… cursed about it. Something forbidden. And I intend to find the answers. Here and now. Henry, do you have your phone on you?
+
+Henry: Yeah?
+
+Brandon: Open gunn.app for me real quick.
+
+Henry: Uhh, okay?
+
+Brandon: Okay, cool. What if we were to change every period to A, B, C, D, and whatever comes next?
+
+Henry: C’mon, that’s not gonna do anything. [They proceed to do so, but with every letter B enters in, a glitching effect plays, in increasing intensity]
+
+Timothy: What the fuck was that? You’re breaking it!
+
+Henry: … Okay, stop messing with me here. I don’t know how you managed to do that with my phone, but that’s not cool.
+
+Brandon: That wasn’t me! I swear! C’mon, just do the last letter. [The final letter is entered, glitching suddenly lowers in intensity. Pause; nothing happens]
+
+Timothy: And nothing happens. Nice.
+
+Henry: Look, I’m done with your stupid stories. I don’t know how you hacked my phone or something, but I’m done. Let’s film tomorrow, Timothy, all this has made me feel sick.
+
+Brandon: Wait wait wait, come back, I’ll stop! We can film real quick. I won’t- [Henry leaves]
+
+Timothy: Bro, get him back, I don’t have time tomorrow! [Brandon runs outside with Timothy following, opening the door to reveal nobody there except a phone on the ground]
+
+Brandon: Hey man, I’m sorry, I didn’t mean- [goes through the backyard door, no one there] Henry??
+
+Timothy: Where’d he go? [Brandon brings the phone back and holds it up so Timothy can see it. Beneath the mess of static and glitches, the UI of `[Redacted]` can be seen]
