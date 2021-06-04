@@ -310,6 +310,70 @@ Brandon: Want to make a video? [end.]
       1. if we directly “reverse” the admin’s work, it’s like saying “fuck self” very openly. We could just have Henry return, and maybe have seen/them somehow assure that they won't be brainwashed again or something like that (sentimental goodbyes?)
       2. maybe not reverse the admin’s goals, but at least make the situation better so the admin doesn have to implement these comically awful things
 
+### Version 1
+Mainish Characters
+
+Henry (protag): Ambivalent, feels like no control so no point; only desire is to see through the development of gunn.app and return home; no feeling of obligation to see it through & feels unable to help → takes LEADERSHIP `[Redacted]`
+* Henry is no longer able to rely on sean and after turning to tim is dissuaded; realizes he has to take it into his own hands
+* This is henry’s volition but prompted by others
+
+Brandon (crack cocaine addict):
+* Backstory: tried to “overachieve” for some opportunity and ended up being publicly outed by the admin/big bad; nobody (students) helped/supported him and some ridiculed him; grew a deep-seated hatred for everybody, thinks that everyone is out to get him and wants revenge.
+* Irrelevant but mentioned in first act, joins after directly confronting Timothy whom he realizes is a big evil support man bad
+* Deep: at a certain point henry confronts him on what he’s doing --- isnt he no different if he is acting out of hatred; isnt he the one stopping others from acheiving their opportunities by destroying everything
+
+Timothy (antag): Starts thinking he and others are weak, not believing in collaboration / teamwork
+* The d e e p moment: seeing henry not weak e m p o w e r  s
+
+Sean: mentory/henry’s only hope → phases out, becomes more background, less of a leadership role (work is DESTROYED by tim + admin, and is no longer able to be the “face” of gunn.app dev)
+
+SCHOOL:
+* Always watching, cams, etc.
+* `[Redacted]`
+* forces studets to wear gunn masks
+
+1. Henry arrives/introduction				(this is an alternate universe!)
+   1. Henry gets tped to _**✨\~AU`[Footnote] A.U. is an initialism of Alternate Universe]`\~✨**_ (where he doesn’t exist?)
+      1. [Previously... moment]
+      2. footsteps/shouting behind him cease`[Footnote] Cede means that things go quiet` (things go silent)
+      3. _**cOloR CoRreCTion time**_ (cinematic aspect ratio transition?)
+      4. He is confused as to why everything is silent, goes back into the backyard to find all things missing, no indication that anyone has been there for a while (no filming happened `[Redacted]`)
+      5. “where’d they go? tf??”
+      6. for some reason decides to not question it and just go home
+         1. scenes for walking, maybe notices weird things (PAUSD admin propaganda signs????) `[Redacted]` IS NOT THEREE
+   2. Proceedings
+      1. Henry doesn't yet know that this is the AU. He just thinks he just had nausea. (“i don’t feel so good”)
+      2. Henry tries to head home, because he thinks nothing has happened and he wants to go home. _**worldbuilding**_ stuff (like weird posters)
+      3. Realizes he forgot comp
+      4. Goes back to yard, sees Tim (realization by henry that he is in alt. universe)
+      5. At some point, henry checks website
+      6. At some point henry realizes the number/letter thing (flashback to remind viewers?)
+2. Henry seeks Sean					(sean is the inventor of UGWA!)
+   1. he meets sean on his way home
+      1. sean shouldn’t recognize him, henry calls out “hey sean”
+      2. sean is confused as to why he is being called out (whomst are you)
+      3. henry accuses sean of pranking him (mean sean)
+      4. over time, henry begins to realize that sean isn’t acting, something is weird
+      5. start asking questions to sean (don’t you reamember GUNN DOT APP
+      6. glitching scene where the app disappears from henry’s telefono
+      7. at this point he realizes something FUCKED is fucking him
+      8. sean is like “why do we need gunn.app, gunn.pausd.org exists”—shows gunn website, schedules on there with LETTERS `[Redacted]`
+      9. henry is like “wait, letters??? wtf” and then things clique in his head
+      10. henry convinces sean he knows him using things only sean (and close friends) could know
+      11. Fast forward explanation… sean is on his side
+3. Henry / Tim / Sean team				(to create gunn.app to get back!)
+   1. Henry tells sean about other ppl (tim/etc)
+      1. they meet timothy somehow
+      2. convinced normally
+   2. Sean tells henry not to look for Brandon (bad boy `[Redacted]` :(()
+   3. fast forward through progress, but sean should be doing most of the work (maybe the way henry talks is with the implication that sean will do all the work)
+4. Tim expose Sean, Henry discouraged		(admin dystopia!)
+5. Henry encouraged
+6. Brandon expose Tim
+7. Brandon DEEP MOMENT
+8. Tim DEEP MOMENT
+9. Henry win
+
 ## gunn.app Series Final Scripts
 ### The end of gunn.app?
 * https://youtu.be/VDvyxK2oaxY
