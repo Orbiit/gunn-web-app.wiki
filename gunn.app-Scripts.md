@@ -67,10 +67,10 @@ If you have any questions or concerns, you can send a message to Ovinus Real on 
 * August 11, 2020
 * WIP Title: Remote Learning
 
-Hi, Henry from gunn.app here again. As you all know, the pandemic has totally changed things for all of us. But that doesn’t mean that you’ll have to miss any classes, because this year, Gunn is zooming to online learning.
+Hi, Henry from gunn.app here again. As you all know, the pandemic has totally changed things for all of us. But that doesn’t mean that you’ll have to miss any classes, because this year, Gunn is zooming to online learning.\
 _[Henry talks in house]_
 
-This fall, Gunn has a brand new schedule, with some unfamiliar features, like classes as short as 30 minutes, biweekly SELF sessions, afternoon announcements, and 9 AM start times. But hey, at least lunch time is always at 11:40! Except when it’s not.
+This fall, Gunn has a brand new schedule, with some unfamiliar features, like classes as short as 30 minutes, biweekly SELF sessions, afternoon announcements, and 9 AM start times. But hey, at least lunch time is always at 11:40! Except when it’s not.\
 _[Henry talks, but in a different location—each scene is in a diff. location; one can be in Minecraft. Show graphics on Screen]_
 
 But don’t worry, you can be sure that gunn.app will be updated with the new schedule so you never have to miss SELF. We take our data straight from the Google Calendar API, so you’ll always know alternate schedules and school events.
@@ -87,16 +87,16 @@ Just remember that whether you’re scrolling through instagram or stabbing pigl
 | Intro: House, 2 people |
 | Ad: Normal thing |
 
-**Intro**
-[Wide shot of front porch of house including sidewalk and door, daytime]
-[X enters frame, goes to door]
-[Cut to close up of door, X rings doorbell, door opens, revealing person Y]
-X: Trick or treat!
-Y: What a cute costume! Here you go! [Hands X a gunn.app ad / QR]
-X: Thanks! [X takes it and puts it in bag as though it is candy, turns to leave]
+**Intro**\
+[Wide shot of front porch of house including sidewalk and door, daytime]\
+[X enters frame, goes to door]\
+[Cut to close up of door, X rings doorbell, door opens, revealing person Y]\
+X: Trick or treat!\
+Y: What a cute costume! Here you go! [Hands X a gunn.app ad / QR]\
+X: Thanks! [X takes it and puts it in bag as though it is candy, turns to leave]\
 [Cut back to wide shot as X leaves frame and Y closes door; put ad text on screen]
 
-**Advertisement**
+**Advertisement**\
 Hi, Henry from gunn.app here. Here's a little known trick you can use with gunn.app. Instead of endlessly looking through folders and folders on Schoology for your zoom link, you can just add your Zoom link to gunn.app and it will automatically notify you when your class starts, so even if you don't know where you’re meeting for Gunn together, you’ll know when.
 
 And that’s not all. If you missed the club fair, you can still see every club’s video on the club tab and even add your clubs to the schedule.
