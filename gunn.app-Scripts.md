@@ -1,4 +1,6 @@
-gunn.app created many videos during the span of 2020&ndash;2021 to promote the app. These are the original scripts that led to those videos, preserved from the original Google Doc. Note that changes would often be made to the scripts during filming and post-production which are not reflected here.
+Note: gunn.app created many videos during the span of 2020&ndash;2021 to promote the app. These are the original scripts that led to those videos, preserved from the original Google Doc. Note that changes would often be made to the scripts during filming and post-production which are not reflected here.
+
+All formatting and typos are intended to match the original document as close as possible, with additional edits made using `this format`.
 
 ## Completed Ads
 ### Vaping Facts & Myths | gunn.app
@@ -117,7 +119,7 @@ gunn.app. It’s as simple as 55643.
 * Not everything changed, however, and not everything will. Gunn’s schedule will always be impossible to understand. SELF will always be here to teach us how our handshakes will lead to our lifelong success. And fifty percent of Gunn students will always be in those piss-filled shit-stained rank-ass bathrooms. Just remember: say no to vaping, and say yes to gunn.app.
 
 ## gunn.app Series Planning
-Prior to creating "Where did he go?", there were many iterations of what would become that story as the series was planned out and expanded. These are the prototype drafts written in that time period.
+Note: Prior to creating "Where did he go?", there were many iterations of what would become that story as the series was planned out and expanded. These are the prototype drafts written in that time period.
 
 ### Version 0
 [Begin with black screen and dialogue from last video]
@@ -829,4 +831,145 @@ HENRY: You really are something aren’t you?
 A pause.
 
 TIMOTHY: Uh. So. Are we going to film this video or what?
+
+## Ez Clap Planning
+### Ez Clap
+* https://youtu.be/RnG9ujSJmE8
+* January 8, 2021
+* WIP Title: gunn.app SONG
+
+[Jingle part]
+
+Dashing thru the halls\
+Cuz ya think you will be late\
+Staring at the walls\
+In a class you hate
+
+There's no need to whine\
+Class is almost done\
+What fun it is to look online\
+As the seconds tick to one oh!
+
+Gunn dot app\
+Gunn dot app\
+Gunn app on the web\
+Oh what fun it is to know when the class is gonna end - oh!
+
+Gunn dot app\
+Gunn dot app\
+Gunn app on the web\
+Oh what fun it is to know when the class is gonna end
+
+A day or two ago\
+There was a four day week\
+But no one seemed to know\
+When we were to meet
+
+Gunn’s website wasn’t clear\
+But I knew where to find\
+The schedule which was over here\
+On ugwa’s epic site oh!
+
+Gunn dot app\
+Gunn dot app\
+Gunn app on the web\
+Oh what fun it is to know when the class is gonna end - oh!
+
+Gunn dot app\
+Gunn dot app\
+Gunn app on the web\
+Oh what fun it is to know when the class is gonna end
+
+
+May I have your attention please?\
+(May I have your attention please?)\
+A fire has been reported in the building\
+(A fire has been reported in the building)\
+Please proceed to the stairways and exit the building\
+Do not use the elevator
+
+[**Rap** part]
+
+It’s early in the morning (`[Redacted]`)\
+This class is kinda boring\
+I wish I had a prep although my GPA be fallin
+
+Why do my classmates all have cameras off?\
+And in breakout rooms nobody ever wishes to talk
+
+Yeah now I’m\
+Looking at the time again\
+Waiting for the moment when\
+All the tedium will finally end
+
+And now the teacher isn’t watching time to pull out my phone\
+And the website that I’m looking at you already know
+
+Like _**yuh**_\
+We got the schedules like AB\
+All of your classes be AP\
+Can't go around catching 19\
+This app be free unlike CB
+
+Zooming around like we don’t care\
+COVID-19 got me real scared\
+Half-hour classes be wack\
+But you know they'll be on our app!
+
+Gunn.app\
+Ez clap\
+Knowing all the schedules really flippin slaps
+
+Gunn.app\
+Ez clap\
+You know I’m on it every day during class
+
+Yeah I got\
+Gunn.app\
+Ez clap\
+Knowing all the schedules really flippin slaps
+
+Gunn.app\
+Ez clap\
+You know I’m on it every single day during class
+
+Yeah we got\
+A list of all your teachers with their roles and emails\
+A GPA grade calculator so you don’t fail\
+Did I mention every single fucking club’s in our list?\
+And you can add them to your schedule with a flick of your wrist
+
+You know we’re\
+Lit shit big hit got a hit list\
+Of all the bugs we wanna fix so UGWA can be flawless
+
+Ain’t no one gonna go to school wearing masks\
+Imagine needing Schoology to get into class
+
+Mask off that’s the tea sis \
+The fuck are you to talk shit?\
+You know without us you’d be going to the wrong period\
+Hi Henry from gunn.app here\
+We’ll tell you all the facts and myths you ever wanna hear
+
+Cuz I got\
+Gunn.app\
+Ez clap\
+Knowing all the schedules really fucking slaps
+
+Gunn.app\
+Ez clap\
+You know I’m on it every day during class
+
+Yeah I got\
+Gunn.app\
+Ez clap\
+Knowing all the schedules really fucking slaps
+
+Gunn.app\
+Ez clap\
+You know I’m on it every day fucking during class
+
+Yeah I got\
+Gunn.app
 
