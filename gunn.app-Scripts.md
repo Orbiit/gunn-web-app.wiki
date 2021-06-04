@@ -642,3 +642,119 @@ HENRY: Alright, I guess-
 Brandon has already turned to leave, leaving Henry alone with gunn.app that still slightly glitches.
 
 END
+
+### The real Ovinus
+* https://youtu.be/Sc_Qu87wXlM
+* May 21, 2021
+* WIP Title: The Real Ovinus
+
+Backyard - Mid-Day\
+Brandon and Henry are sitting at a table with computers, looking at the gunn.app code.
+
+BRANDON: Do you remember what the code looked like to you?\
+HENRY: Well, I didn’t really pay attention to it ever; it was more Sean’s job.\
+BRANDON: Well, then I guess we have no way of knowing what’s wrong. How similar is this app?\
+HENRY: It looks identical except, of course, that it uses letters, and the paywall. Is it possible to get rid of that? Why do you even have a payment system in the first place?\
+BRANDON: Well, to make profit, right? I mean, it took a lot of work to… put this together, and the domain is also a monthly cost that needs to be covered. Anyway, I don’t really think that’s the issue here. I mean, there are bigger differences like the fact that you say Sean made it. Maybe he added some weird features that I didn’t think of. Are you sure you checked that everything is the same?\
+HENRY: I can’t recall anything else that might have changed.\
+BRANDON: Look, if people didn’t want to pay, they wouldn’t. I don’t need any economics classes to tell me that much. At the end of the day, I’m providing a service, and that shouldn’t be taken for granted.\
+HENRY (briefly pausing): … Okay.
+
+Henry digs further into the code and happens across a commented-out ASCII art sheep.
+
+HENRY: Oh, are you into sheep too?\
+BRANDON: What? Sheep? Yeah, sure, I guess. Well, let me know if you find anything we didn’t check.
+
+Brandon leaves the scene. Henry considers the circumstances for a moment, then searches up Sheeptester on GitHub. It has Sean’s personal information but also shows no activity for three years. He then begins to write an email to Sean.
+
+CUT TO BLACK
+
+Sean’s House - Evening\
+Henry and Sean are conversing.
+
+SEAN: So you’re telling me that alternate realities exist and you aren’t just some kid on crack.\
+HENRY: I know it sounds crazy, is there any other way to explain it?\
+SEAN: LSD is a strong one, let me tell you. But hey, it sounds exciting, so why not?\
+HENRY: So why is Brandon going around saying that he made gunn.app?\
+SEAN: Have you heard of plagiarism? It’s not a victimless crime, as you can see in front of you.\
+HENRY: And you just let it happen?\
+SEAN: Well, school teaches us to avoid conflict. Who can prove that it wasn’t Brandon who created it? I’ve already received a stern warning to not copy him.\
+HENRY: But I need you to recreate gunn.app, because I think that’s the only way I can get back to normal.\
+SEAN: Didn’t I just tell you that I want to avoid conflict?\
+HENRY: Who’s going to know? Just do your thing, and everything will be fine.\
+SEAN (considering): It is quite unfortunate that Brandon is profiting off his ability to copy and paste, so I suppose I can provide some assistance.
+
+Start timelapse of Sean and Henry working on gunn.app. Intersperse this with shots of Brandon pensively looking over reviews. He pauses to write a response as if he is considering, then eventually decides to say “Write one yourself.” At the very end, Henry commits to GitHub.
+
+END
+
+### The least they could do
+* https://youtu.be/cq373JitjuQ
+* May 25, 2021
+* WIP Title: Rome
+
+Sean Meeting Place - Late Afternoon\
+Music plays as Henry and Sean work on developing a new gunn.app.
+
+CUT TO HENRY AND SEAN
+
+HENRY: Okay, I think that should be good for today.
+
+Henry commits his changes to GitHub, then proceeds to begin to pack his things.
+
+SEAN: With any luck, this can all be done within the week.\
+HENRY: Sounds great. Same time here tomorrow?\
+SEAN: Sure. I gotta ask- so how do you mean to get people to use this without Brandon finding out? ~And what URL are you going to use?~\
+HENRY (pausing): We’ll… get to that when we get there.\
+SEAN: Hmm. Whatever you say.
+
+CUT TO\
+Outside School - Afternoon\
+Brandon walks quickly up to Henry.
+
+BRANDON (fake nice): Hey Henry. How’s it going?\
+HENRY: I’m doing alright.\
+BRANDON: Right, right, right. Look, you’re a great friend of mine. Always have been. You said it yourself! And I’m sorry we couldn’t really figure out the app earlier.\
+HENRY: That’s fine. You know, we should probably just put all of that behind us, you know? It was really weird, but-\
+BRANDON: Cool. Yeah. Let me tell you a story.\
+HENRY: Uh, I really gotta go meet someone soon-\
+BRANDON: Hear me out. It’s freshman year history class. And the final project is a group presentation on Rome. Seems simple right? First day, we all split up the work. One section for each person. Over the next few days, I get all my work done. So how about my groupmates? Haven’t started yet. Okay, fine, people are busy. I get it. Next class period. Still haven’t started. Not a single world. Sure, as long as they get it in time. Last day before it’s due. Again, they are empty handed. So I had to do everything- literally everything for the group. They get up there and read the notes I wrote showing the images I got explaining the research I found. And in the end, guess what? We all get an A. The same grade.\
+HENRY: And why are you telling me your life story?\
+BRANDON: Because, think about it. Did those kids deserve that A? They didn’t put in any of the work. I did all of it, and yet we all get the same output.\
+HENRY: It’s just a group project, why-\
+BRANDON: Henry, the world is full of freeloaders. People who take and take and take and take and give nothing in return. Is that fair? Where all the idiots in the world just get everything from us? Our hard work? I tell you this to make a point. Why should I let people use my app for free? What have they given me?\
+HENRY: … I can’t believe I’m saying this, but you are somehow even more of an asshole here.\
+BRANDON: Henry-\
+HENRY: How entitled do you have to be to expect something in return? You should be making these things because you want to help people, not just yourself.\
+BRANDON: I am helping them-\
+HENRY: With a ridiculous price tag on it!\
+BRANDON: IT’S THE LEAST THEY COULD DO.\
+HENRY: For an app that you stole.\
+BRANDON: Except you can’t prove that. As far as anyone is concerned, this intellectual property is mine. And no one- NO ONE is going to take it away from. Not you, and not Sean.\
+HENRY: What do you mean-\
+BRANDON: Do you think I’m stupid?? That what, I’m just going to let Sean usurp the position I’ve worked years to get to?? Nice code you got there for a new gunn.app. Publicly available, of course to everyone, including me. You thought I wouldn’t see this?
+
+Brandon demonstrates by pulling up the GitHub on his phone and showing it to the camera (Henry POV).
+
+BRANDON: Yeah. I tried being nice. And this is how you repay me. You’re just like everyone else. I’m sure Sean will be pleased to know he’ll be in the admin office if he keeps working on this. You didn’t have to pull him into this, but you did.\
+HENRY: The admin can’t do anything to Sean-\
+BRANDON: What, did you forget? Oh right, because you lost your fucking mind and don’t remember anything correctly. The admin will do whatever I want as long as gunn.app is at the top. You think they care about the truth? Your operation is gonna cause a problem, and that’s the only thing they care about. Making sure there’s no problems. I’m being nice here, you know. I’m giving you a warning. Don’t cross me again. And that goes for your buddy Sean too.
+
+Brandon leaves.
+
+CUT TO\
+Sean Meeting Place - Late Afternoon\
+Henry is sitting as Sean approaches.
+
+HENRY: Hey Sean, there’s something I should tell you-\
+SEAN: I can’t work on the app anymore.\
+HENRY: Did Brandon-\
+SEAN: I said that I would help you under one condition. Just one. And still, you didn’t meet that.\
+HENRY: Sean, I didn’t know-\
+SEAN: Henry, I can’t get on the admin’s bad side again. They’d look for any excuse to get me out and you’ve just handed it to them.\
+HENRY: Look, I’m sorry, I-\
+SEAN: See you, Henry. Actually, I probably won’t.\
+
+Sean leaves. Henry is :pensive:. He opens his computer and looks at the unfinished code.
+
+CUT TO BLACK
