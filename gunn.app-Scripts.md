@@ -973,3 +973,51 @@ You know I’m on it every day fucking during class
 Yeah I got\
 Gunn.app
 
+### How to Make a Music (Ez Clap)
+* https://youtu.be/yCieOH90T8w
+* January 22, 2021
+* WIP Title: THE MAKING OF LIL BRUH
+
+**Intro**\
+Hi. It’s me, the greatest rapper of all time here. We just made a song about our app, and this video will explain everything that went into making it happen.
+
+**Production**\
+So I produced the instrumental for this track using FL Studio because, well, we all love those lifetime free updates, am I right?
+
+When it comes to the sounds, apart from the piano and the drums, all of the instruments were actually programmed by me using Serum, really because I just don’t own anything else. On the same note, all of the percussion samples used in the track were actually from the default stock sounds that come with this program just with heavy effects because, I mean, I just can’t be bothered to go out and buy another drum pack.
+
+The jingle part is in 112 BPM and in Eb major, mainly to fit Henry’s vocal range and to make the trumpet part easier to play because brass instruments and sharp keys are a bit of an oof.
+
+It turns out that Jingle Bells, being written two centuries ago, is not the most modern song. So I attempted to spice it up a bit by adding a pop drum beat to it and a thick bass. Ooh, listen to that SLIDE.
+
+From there I just added some sprinkler hi hats, a riser, and some random lead to outline the melody. Oh yeah, and this thing [play the “YAHH” sound effect]. The verses are even more simple with these crispy chords basically carrying the entire thing. And then some Gross Beat [show reverse].
+
+Now, the prestigious Timothy plays quite a good trumpet, so I decided to steal his skills for this track. Most of the time there’s actually a second trumpet track playing which is just the original but pitched up an octave just to make it sound even brighter.
+
+Then I just recorded like six layers of guitar to fill up the sound. As you can probably tell, I’m not really a guitar player.
+
+And then the vocals from of course, Henry from gunn.app. Now, anything Henry makes is already perfect and amazing and great. But in the end, raw recordings just are lame. And we can’t have Henry look lame! So of course, we use the power of OTT. This free plugin literally takes sounds and just makes them sound good. Just listen: these sound so lame. Gotta put ten layers of OTT on it [squash the sound]. And some background vocals from me. As you can probably tell once again, I’m not really a singer.
+
+Now, if you thought that this track couldn’t get any simpler, well, the rap portion is really just 12 loops on repeat at different times. You got the typical drum beat with that slippery 808 bass. You got the repetitive piano that literally outlines no more than two chords. You got the moody arp to set that moody tone. But really what gives this beat that extra kick, that extra buck, that extra oof you know, is the little fills and sound effects.
+
+Look at this riser that took way too long to program, this synth that tries its best to sound like a brass shot but still falls heavily short, just like my grades, this snare fill that drops down so you know it means business, and this uh thing [play sparkle]. All together making this [highlight sparkle]. Then in the hook you just add some chords and some hype claps to get that music moving and wow, you’re all done! It’s that easy! I spent 30 hours on just this rap instrumental and it’s not even good why didn’t I just get a royalty free beat off the internet there’s like 2000 of them why just why just why just why-
+
+And then finally, the rapping. Just put some of that on that, and perfect [put OTT]!
+
+**Editing**\
+Okay, so now we have our numerous gigabytes of filming. Now, it’s time to edit! Like the music, the different sections were all separated into different project files.
+
+One thing about this video is that almost everything from the lyrics to the cuts are lined up to the music. This is a bit hard to do when After Effects and Premiere only line up to seconds and frames. So what I had to do was set up this shit on Desmos to convert between the two.
+
+The jingle part was done in After Effects, mainly because I thought I was going to put fancy transitions between cuts which I ended up not doing, so oops. Because this is a music video, we didn’t have any audio layers to sync up except the track itself, but I did have to line up the video to the music frame-perfect.
+
+After that and some epic coloring for organization, I just took the best shots of Henry and Timothy interspersed with me randomly playing piano and guitar and called it a day after some nice color correction.
+
+The rap stuff was a bit more complex. After cutting everything and putting the shots together in Premiere, I exported it to After Effects. There are really two main things going on here, the first being the animated captions and rotoscoping, where I can put stuff behind Henry or me. First, every phrase in the captions has its own layer so I can line them each up to the beats, leading to this 300 layer monstrosity of a pre-comp. Then, I code each one to basically reference this block of code I store in another that sort of makes it wiggle into place by randomizing the scale for the first few frames. They also slightly move around.
+
+Whenever the captions move with the camera, I’ve animated the movement frame by frame, which wasn’t too tedious because it’s in 30 FPS.
+
+For the rotoscoping I just used AE’s default roto brush and went frame by frame to clean up the edges. What it basically does is guess according to its algorithms what is the foreground of the scene and then interpolates that to the rest of the frames, but of course it’s going to mess up at some points.
+
+Finally, the transition. Unfortunately, the shot we had was pretty out of focus and also slightly lower quality than HD but I think you get the point. What we did was film at a street lamp during the day with chalk marking Henry and the tripod’s location, then return to the same exact spot the following night. In the end, it lined up pretty well in my opinion.
+
