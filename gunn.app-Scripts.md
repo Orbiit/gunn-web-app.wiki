@@ -832,7 +832,7 @@ A pause.
 
 TIMOTHY: Uh. So. Are we going to film this video or what?
 
-## Ez Clap Planning
+## Ez Clap etc.
 ### Ez Clap
 * https://youtu.be/RnG9ujSJmE8
 * January 8, 2021
@@ -1021,3 +1021,260 @@ For the rotoscoping I just used AE’s default roto brush and went frame by fram
 
 Finally, the transition. Unfortunately, the shot we had was pretty out of focus and also slightly lower quality than HD but I think you get the point. What we did was film at a street lamp during the day with chalk marking Henry and the tripod’s location, then return to the same exact spot the following night. In the end, it lined up pretty well in my opinion.
 
+## Abandoned Scripts
+### Mini ads
+* Circa fall 2019
+
+**Mini ad #1**\
+[scrolling through long screenshot of UGWA, zooming into the time until the period ends]\
+"If only there was a way to see [the alternate schedule / when class will end]..."\
+[cut to https://gunn.app/ with "It even has a barcode generator!"]
+
+**Mini ad #2**\
+[just https://gunn.app/; dark red on light grey]\
+"Consider performing a mini-enlightenment by going to https://gunn.app/"
+
+"It has the _correct_ Gunn schedule," [scrolling through long screenshot of weird alt schedule]\
+"a barcode generator," [barcode being typed then shown]\
+"and a couple other features." [white text on black flashing through a bunch of features]
+
+[https://gunn.app/ again]
+
+**Mini sad ad**\
+Every day, students go to the wrong period, become tardy, or wait minutes in [insert some class here you want to roast] not knowing when the pain will stop. Lunch just seems so near yet so far.
+
+A simple click to gunn.app can save all of these poor children. Finally, they can escape the embarrassment of walking into F Period Physics when they have it G. Be on time. And watch the clock with vigor with the knowledge of just how much longer [class] will last.
+
+Share this story so more people can know and help the cause. Gunn.app. [insert slogan]
+
+### gunn.app+
+* Circa spring 2020
+
+| |
+| --- |
+| **Intro / Outro** |
+| Location: Gunn sign |
+| Henry, Brandon, Audio, Prompter |
+| **Henry Continues** |
+| Location: Gunn sign (parking lot) |
+| Henry, Brandon, Audio, Prompter |
+| **Demonstration (VO)** |
+| No video |
+| Henry (VO) |
+
+**Intro**\
+Hey, Henry from gunn.app here. We’ve had an incredible year of gunn.app, and think it’s time for the next step. We are always trying to innovate and bring new features to students. Additionally, last video, we mentioned that since gunn.app is completely free, we rely on very simple $100 donations to keep this running. After all, these videos don’t pay for themselves! [Joking image of YT ad revenue]
+
+**Henry Continues**\
+Unfortunately, since that video, we’ve received only $1 in donations, and that one came from us testing to see if the link even worked.
+
+So to combine both interests, we’ve decided to introduce gunn.app Premium, coming April 1.
+
+**Demonstration (VO)**\
+For only $900, you can get access to all new features like language translations, ad-free usage, and cosmetic skins! That costs less than your monitor stand, and that’s a great price.
+
+We’ve also made some features currently on the app exclusive to Premium users such as the club list, faculty list, barcode generator, map, grade calculator, calendar, and daily schedule, but we are certain that these changes will be largely unnoticeable for our regular users.
+
+**Outro**\
+And don’t worry, all users will be able to sign up for a 7-day free trial to see if they want to upgrade to premium. So what are you waiting for? Go to gunn.app and get your subscription today.
+
+### Interviews
+* Circa spring 2020
+
+| |
+| --- |
+| **Intro** |
+| Location: Gunn sign |
+| Henry, Brandon, Audio, Prompter |
+| **Interview #1** |
+| Location: P Building second floor |
+| Henry, Brandon, Timothy |
+| This needs to be memorized |
+| **Interview #2** |
+| Location: Big tree @ Miranda drop-off |
+| Henry, Brandon, Edmund |
+| This needs to be memorized |
+| **Interview #3** |
+| Location: Sand pit |
+| Henry, Brandon, Steven |
+| This needs to be memorized |
+
+
+**Intro**\
+Hi, Henry from gunn.app here. We’re always trying to make the most high-quality innovations and features for students in our app, and because of that, nothing is more important to us than your input. So we went to the streets of Gunn High School to see what everyday people think.
+
+**Interview #1**\
+Henry (asking Timothy): Hey, would you like to answer some questions for a video?
+Timothy: Sure!
+
+**Interview #2**\
+Henry (asking Steven): Hey, would you like to answer some questions for a video?
+Steven: Oh is this for TBN?
+Henry: No, it’s for our 5 facebook friends that watch our videos.
+
+**Interview #3**\
+Henry (asking Edmund): Hey, would you like to answer some questions for a video?
+Edmund: Not really.
+Henry: Great! What do you think about gunn.app?
+
+Timothy: Oh, it’s the best! I literally have no memory skills and the Gunn schedule is so erratic. It helps me get to my classes on time!
+
+Steven: I use it for its barcode generator so I never have to bring my student ID for FLEX!
+
+Edmund: What’s that?\
+Henry: gunn.app. Unofficial Gunn Web App? UGWA?\
+Edmund: What?\
+Henry: Okay moving on, what do you think is the best feature about gunn.app?
+
+Timothy: Definitely the map. I always mix up the buildings and numbers! But gunn.app has a map that you can zoom and pan.
+
+Steven: I think the club list is okay, so I know where and when clubs meet, and if they still exist.\
+Henry: So overall, how would you rate gunn.app out of 100?\
+Steven: I’d have to say a solid 19.\
+Henry: 90?\
+Steven: 19.\
+Henry: 90! That’s an A!
+
+Henry: So how would you rate gunn.app on a scale of “wow” to “cool?”\
+Timothy: All of the above?
+
+Edmund: So I still don’t really know what this is so I guess, yes?\
+Henry: So do you have any last questions about gunn.app?\
+Edmund: I think we are done here.
+
+Timothy: How can I contribute?\
+Henry: Great question. As you know, gunn.app is completely free. So for profit, we only ask for a simple donation of $100. You can find the donate link in the description.
+
+Steven (holding script): Yeah, are we getting paid for this video?\
+Henry: ..\
+Steven: ..\
+Henry: ..\
+Steven: ..\
+Henry: And that’s all the time we have. Remember to donate, and we’ll see you next time!
+
+### Corona Time
+* Circa spring 2020
+
+Hey, Henry from gunn.app here. `[Redacted]`, and you know what that means! Field trips: cancelled. Dances: cancelled. Sports: cancelled. Prom: cancelled. Then postponed. Then cancelled. Even school itself was cancelled! And of course, CAASPP testing: cancelled… n’t. But gunn.app? Better than ever.
+
+A little known feature of gunn.app is that it takes all its data straight from the official Gunn Google Calendar - so all school events listed there will also show up on the app - or at least, the school events that are left.
+
+### Gunn Together
+* Circa fall 2020
+
+Hi, Henry from gunn.app here. We now live in a world dominated by technology, artificial intelligence, and the internet, and this new environment has its own set of rules that everyone should follow to be the best digital citizen.
+
+For example, many of you might be surprised to learn that my last name isn’t actually from gunn.app. I have been using a **nickname** this entire time, which is our first tip: never give out your name or username.
+
+Another tip is to avoid using all caps when typing. This usually gives off a sense of yelling. For example, this (“SUBSCRIBE TO OUR CHANNEL OR YOU WILL HAVE BAD ZOOM CONNECTION”) can be quite rude, while this (“subscribe to our channel or you will have bad zoom connection :)”) is noticeably nicer in tone.
+
+Finally, a hallmark of being a good digital citizen is being punctual and on time. Luckily, gunn.app can help you with that. A new feature allows you to receive notifications right before your class starts no matter what device you are on! And when your class is about to start, you can get to your zoom directly from gunn.app with another new feature for zoom links.
+
+Remember, be a good digital citizen, get to class on time, and use gunn.app.
+
+### Club Fair
+* Circa fall 2020
+
+[Wide shot senior quad, small figure of Henry, folding table, and tri-fold.]\
+Henry [from distance]: Sheep club! Come check out the sheep club!
+
+[Cut to close-up: the table as empty signup sheets and a pen. The tri-fold looks like a third grade science fair project]\
+Henry: Learn all about sheep! Lunchtimes on Fridays!
+
+[Silence, as camera pans over deserted school]\
+Henry [voiceover]: Quarantine. Maybe not the best time to be holding a physical club fair. But that won’t stop us from having clubs this year!
+
+[Cut to the usual shot]\
+Hi, Henry from gunn.app here. While this year, there won’t be crowds of students checking out tightly packed tri-folds packed with bribes in the form of candy, Gunn is still holding a virtual club fair!
+
+Clubs are a great way of meeting people, forming a community around a common interest, and providing students with a college application-level leadership experience. They can also provide unique opportunities and experiences for students.
+
+And best of all, if you were ever searching for a new club to join, gunn.app has you covered. Not only does the app have every registered club in its list, but it also contains the teacher advisor, presidents, and description as information! Best of all, it’s updated even faster than Gunn moves to new construction projects!
+
+[Cut back to Henry at Gunn]\
+So even if the Sheep club might not be finding its legs this year, you can be sure that the multitude of other options will always be available to you on gunn.app.
+
+### Genius Parody
+* Circa winter 2020
+
+So a while ago Henry actually made what would spawn the idea of the rap song. He took the fire alarm sound, “May I have your attention please?” and put it to a rap beat and I thought, wow, we should totally make this into a full rap song, you know, me being such an amazing rapper and all.
+
+[Genius intro type]\
+[Verse 1]
+
+Dashing through the halls / ‘Cause you think you will be late / Staring at the walls / In a class you hate
+
+You know, whether it’s in person or at home, I think everyone at some point has experienced this. Just running around because you don’t know if you are late or not or being bored out of your mind during class- just awful.
+
+There's no need to whine / Class is almost done / What joy it is to look online / As the seconds tick to one oh
+
+So, you could whine about all of this and that. Or, you could just use gunn.app. And it really is the most satisfying feeling to see that little progress bar go up and those numbers go from minutes to seconds to zero.
+
+[Chorus 1]
+
+Gunn dot app / Gunn dot app / Gunn app on the web / Oh what fun it is to know when the class is gonna end - oh! / Gunn dot app / Gunn dot app / Gunn app on the web / Oh what fun it is to know when the class is gonna end
+
+This part is pretty self-explanatory. It’s just an overall good time here at gunn.app!
+
+[Verse 2]
+
+A day or two ago / It was a four day week / And no one seemed to know / When we were to meet
+
+Sometimes I don’t know why Gunn calls its alternate schedules “alternate” when they appear so often. I guess this year we haven’t had as many as before but still, the amount of times the schedule is just slightly off is just frightening.
+
+Gunn’s website wasn’t clear / But I knew where to find / The schedule which was over here / On UGWA’s epic site oh!
+
+Honestly, with the amount of times Gunn just contradicts themselves on what the schedule really is, they should just make gunn.app official and sponsor us. Please.
+
+[Transition]
+
+May I have your attention please? / May I have your attention please? / A fire has been reported in the building / A fire has been reported in the building / Please proceed to the stairways and exit the building / Do not use the elevator
+
+So I actually found the sample online from the company that sells these fire alarm messages. Apparently the file type was proprietary but I kinda just converted it to an mp3 and slapped it in. Please don’t sue.
+
+[Verse 3]
+
+It’s early in the morning / This class is kinda boring / I wish I had a prep although my GPA be falling
+
+This line is based on a true story.
+
+Why do my classmates all have cameras off? / And in breakout rooms nobody ever wishes to talk
+
+Okay, this is just a legitimate question I’m asking, because nowadays, I’m trying to have a conversation in these breakout rooms, and there’s just- silence. At least on the first day of school, everyone had their cameras on and were trying their best to appear attentive.
+
+Yeah now I’m / Looking at the time again / Waiting for the moment when / All the tedium will finally end / And now the teacher isn’t watching time to pull out my phone / And the website that I’m looking at you already know
+
+How is the teacher going to know when people are on their phones? I mean, what are students supposed to do, get an education?? Get outta here.
+
+Like yuh / We got the schedules like AB / All of your classes be AP / Can't go around catching 19 / This app be free unlike CB / Zooming around like we don’t care / COVID-19 got me real scared / Half-hour classes be wack / But you know they'll be on our app!
+
+I still don’t quite understand why we have half-hour classes. Like, what can be accomplished in that time? It seems like attendance is taken, and then class is over! Also, CB also refers to a certain organization that is not in fact free of charge.
+
+[Chorus 2]
+
+Gunn.app / Ez clap / Knowing all the schedules really flippin slaps / Gunn.app / Ez clap / You know I’m on it every day during class
+ / Yeah I got / Gunn.app / Ez clap / Knowing all the schedules really flippin slaps / Gunn.app / Ez clap / You know I’m on it every single day during class
+
+What can I say? It’s an ez clap. No cap.
+
+[Verse 4]
+
+Yeah we got / A list of all your teachers with their roles and emails / A GPA grade calculator so you don’t fail / Did I mention every single fucking club’s in our list? / And you can add them to your schedule with a flick of your wrist
+
+I think there are a lot of features in gunn.app that people just aren’t aware of. Like did you know that UGWA has super detailed info on every club down to their meeting URL? Or that you can literally add them to the schedule?
+
+You know we’re / Lit shit big hit got a hit list / Of all the bugs we wanna fix so UGWA can be flawless / Ain’t no one gonna go to school wearing masks / Imagine needing Schoology to get into class
+
+Look, if you can get the students to all collectively hate something, then you really messed up. So all I’ll say is that that hybrid proposal was really a bruh moment for the district. Secondly, when Schoology or RapidIdentity is down and people can’t get their links, you know I’ll just be chilling here with gunn.app just automatically sending them to me 5 minutes before class starts.
+
+Mask off that’s the tea sis / The fuck are you to talk shit? / You know without us you’d be going to the wrong period
+
+At the end of the day, maybe you don’t like sheep. Maybe you don’t like rap music. Maybe you do really love the piss-filled shit-stained rank-ass bathrooms. But regardless, y’all be using the app. Now, the line “mask off” refers to the slang term for “being honest”; I’m not actually calling for people to take off their masks. Just want Twitter to know I’m joking.
+
+Hi Henry from gunn.app here / We’ll tell you all the facts and myths you ever wanna hear
+
+We got tons of content here at gunn.app. Is it factual or not? Who knows? It’s content nonetheless.
+
+[Outro]
+
+Yeah, I would say that I could take on- who was that guy? M&Ms? Yeah. I think I would destroy him in a rap battle. Easy.
